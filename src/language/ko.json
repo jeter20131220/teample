@@ -1,0 +1,21 @@
+{
+  "title": "AI 지능 고객 서비스",
+  "prologue": "안녕하세요. 지능형 고객 서비스 시스템을 이용해 주셔서 환영합니다.",
+  "service": "어떻게 도와드릴까요?",
+  "cta_buy": "바로 구매",
+  "cta_url": "즉시 이동",
+  "customer_show": "실제 고객 상담원",
+  "customer_hide": "실제 고객 상담원",
+  "location_guide": "위치 안내",
+  "service_information": "서비스 정보",
+  "ar_tour": "進行 AR 導覽",
+  "select_location": "請選擇您的位置進行 AR 導覽",
+  "question": "질문하려면 클릭하세요",
+  "qr_code_scan_prompt": "請掃描 QR Code 取得當前位置",
+  "tap_to_start_scan": "點我開啟掃描",
+  "current_location": "當前位置",
+  "select_navigation_location": "請選擇導覽位置",
+  "system_construction": "系統建置中，<br />關閉語音輸入功能。",
+  "tap_to_record": "點選以進行錄音",
+  "close": "關閉"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "AIインテリジェントカスタマーサービス",
+  "prologue": "こんにちは、インテリジェントカスタマーサービスシステムをご利用いただき、ようこそ。",
+  "service": "どうすればお手伝いできますか？",
+  "cta_buy": "すぐに購入する",
+  "cta_url": "すぐに行く",
+  "customer_show": "AIインテリジェントカスタマーサービス",
+  "customer_hide": "AIインテリジェントカスタマーサービス",
+  "location_guide": "位置ガイド",
+  "service_information": "サービス情報",
+  "ar_tour": "ARナビを利用",
+  "select_location": "あなたの現在地を選んで、ARナビを利用します。",
+  "question": "質問するにはここをクリック",
+  "qr_code_scan_prompt": "請掃描 QR Code 取得當前位置",
+  "tap_to_start_scan": "點我開啟掃描",
+  "current_location": "當前位置",
+  "select_navigation_location": "請選擇導覽位置",
+  "system_construction": "系統建置中，<br />關閉語音輸入功能。",
+  "tap_to_record": "點選以進行錄音",
+  "close": "關閉"
+}

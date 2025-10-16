@@ -1,0 +1,21 @@
+{
+  "title": "AI 智能客服",
+  "prologue": "您好，歡迎您使用集仕多智能客服，請問有什麼可以為您服務的呢？",
+  "service": "",
+  "cta_buy": "立即購票",
+  "cta_url": "立即前往",
+  "customer_show": "叫出真人客服",
+  "customer_hide": "隱藏真人客服",
+  "location_guide": "位置導引",
+  "service_information": "服務資訊",
+  "ar_tour": "進行 AR 導覽",
+  "select_location": "請選擇您的位置進行 AR 導覽",
+  "question": "點我問問題",
+  "qr_code_scan_prompt": "請掃描 QR Code 取得當前位置",
+  "tap_to_start_scan": "點我開啟掃描",
+  "current_location": "當前位置",
+  "select_navigation_location": "請選擇導覽位置",
+  "system_construction": "系統建置中，<br>關閉語音輸入功能。",
+  "tap_to_record": "請點我開始講話",
+  "close": "關閉"
+}
