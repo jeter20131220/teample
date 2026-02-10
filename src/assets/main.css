@@ -1,1 +1,25 @@
 @import './base.css';
+
+@font-face {
+  font-family: 'DFLungMenStd-W9';
+  src: url('@/assets/fonts/qiuqian-subset.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* 這裡是範例樣式 */
+.calligraphy {
+  font-family: 'DFLungMenStd-W9';
+  /* font-size: 1.8rem; */
+  /* color: #caa64c; */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  text-shadow:
+    1px 1px 2px rgba(0,0,0,0.4),
+    0 0 8px rgba(255,255,200,0.4);
+}
+
+.DFLungMenStd{
+  font-family: 'DFLungMenStd-W9';
+
+}

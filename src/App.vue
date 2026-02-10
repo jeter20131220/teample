@@ -9,7 +9,7 @@ import { ref } from 'vue';
 
 </template>
 
-<style>
+<style lang="scss">
 .swiper-button-prev,
 .swiper-button-next {
   color: var(--main-color) !important;
@@ -25,9 +25,9 @@ import { ref } from 'vue';
   right: var(--swiper-navigation-sides-offset, 0px) !important;
 }
 
-html.a-fullscreen .a-canvas {
+/* html.a-fullscreen .a-canvas {
   border-radius: 10px !important;
-}
+} */
 
 
 </style>

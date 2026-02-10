@@ -1,5 +1,11 @@
 import { createRouter, createWebHistory, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
+import HomeView2 from '../views/Homeview2.vue'
+import HomeViewWs from '../views/HomeViewWs.vue'
+
+import wb from '../views/Webscoket.vue'
+
+
 
 const router = createRouter({
   history: createWebHashHistory(),
@@ -7,7 +13,12 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: HomeView,
+      component: wb,
+    },
+    {
+      path: '/wb',
+      name: 'wb',
+      component: wb,
     },
   ]
 })

@@ -1,6 +1,6 @@
 /* color palette from <https://github.com/vuejs/theme> */
 :root {
-  --main-color: #77620C;
+  --main-color: rgba(40, 230, 200, 0.12);
   --sub-color: #CABCCD;
   --bg-grey: #9a9fa3;
 }
